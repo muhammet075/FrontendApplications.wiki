@@ -74,3 +74,7 @@ async function handleSteden(req, res) {
     });
 }
 ```
+<br/>
+
+De app is gedployed op heroku 🚀🚀<br/>
+https://frontendapplications.herokuapp.com/
