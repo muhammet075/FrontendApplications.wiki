@@ -35,6 +35,17 @@ app.get("/", (req, res) => {
 });
 ```
 
+## EJS
+EJS is een templating taal wat gebruikt wordt in Exrpess. Bijvoorbeeld je maakt een component body aan, en die plaats je dan in de index bestand. Dat bestand is altijd open op de browser en die wordt de heletijd gerefesht met nieuwe content, bijvoorbeeld als je op een andere link binnen de site klikt, blijft de index pagina nog steeds open maar alles in de `<%- body %>` tag veranderd alleen.
+
+```
+<header>
+</header>
+      <main><%- body %></main>
+<footer>
+</footer>
+```
+<br/>
 
 ## API Fetchen
 Hieronder wordt met async en await een api gefetcht. Op de pagina <a href="https://github.com/muhammet075/FrontendApplications/wiki/Inwoners-Nederland">Inwoners Nederland</a> ben ik er dieper op ingegaan.
