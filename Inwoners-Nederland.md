@@ -14,11 +14,11 @@ Na het afronden heb ik een komma geplaatst na de eerste karakter. Dus 17000 word
 
 Na het afronden en het decimalen van de data heb ik het in een nieuwe array gepusht en vervolgens laten renderen naar de EJS bestand. In mijn script heb ik met EJS de nieuwe array gevuld met data die ik heb afgerond.<br/>
 
-`//met EJS wordt de data uit de API toegevoegd in de array,
-      const dataNederland = [
-          <%for (i = 20; i < inwoners.length; i++) {%>
-            { inwoners: <%= inwoners[i] %>, jaar: <%= nieuwData[i].year %> },
-          <%}%>
+Met EJS wordt de data uit de API toegevoegd in de array
+`     const dataNederland = [<br/>
+          <%for (i = 20; i < inwoners.length; i++) {%><br/>
+            { inwoners: <%= inwoners[i] %>, jaar: <%= nieuwData[i].year %> },<br/>
+          <%}%><br/>
         ];`
 
 Met EJS heb ik met een loop de inwoners van Nederland van 1960 tot en met 2018 in een lijst weergegeven. De data is afkomstig uit de server.js bestand. Vervolgens ben ik aan de slag gegaan met D3.
