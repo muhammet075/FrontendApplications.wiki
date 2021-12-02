@@ -34,6 +34,15 @@ Met EJS heb ik met een loop de inwoners van Nederland van 1960 tot en met 2018 i
 Ik heb met de Data een barchart gemaakt, op de X-as staat de inwoners aantal en op de Y-as de jaren die de inwoners vertegenwoordigen. 
 
 
+De groottes van de margin width en height definieren voor de grafiek. Met deze variabelen heb ik in de code gebruikt voor de grafiek
+```
+    const margin = { top: 80, bottom: 0, left: 150, right: 0 };
+    const width = 1000 - (margin.left - margin.right);
+    const height = 1000 - (margin.top - margin.bottom);
+```
+Vervolgens maak ik de SVG aan 
+
+
 ## Filteren
 Ik heb ook een filter functie aangemaakt. Ik heb een checkbox aangemaakt met een label laatste 10 jaar weergeven. Als de label gecheckt wordt, wordt er een if state geactiveerd. Een nieuwe variabel wordt aangemaakt met de data die groter is dan 16.4. Hierdoor krijg je de resultaten te zien van de afgelopen 10 jaar.
 ```
