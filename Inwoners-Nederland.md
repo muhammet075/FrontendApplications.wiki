@@ -23,3 +23,5 @@ Na het afronden en het decimalen van de data heb ik het in een nieuwe array gepu
 
 Met EJS heb ik met een loop de inwoners van Nederland van 1960 tot en met 2018 in een lijst weergegeven. De data is afkomstig uit de server.js bestand. Vervolgens ben ik aan de slag gegaan met D3.
 
+<img src="https://camo.githubusercontent.com/de9f1f5a9dc42fa6fc2550d6ec3b5b595899149f5440218511d5ec07f79fb43c/68747470733a2f2f692e6962622e636f2f6754466b3764702f53636865726d61666265656c64696e672d323032312d31322d30322d6f6d2d31332d33332d35302e706e67" alt="Grafiek"
+/>
