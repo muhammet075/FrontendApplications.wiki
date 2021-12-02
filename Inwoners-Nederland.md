@@ -27,6 +27,21 @@ Met EJS heb ik met een loop de inwoners van Nederland van 1960 tot en met 2018 i
 
 Ik heb met de Data een barchart gemaakt, op de X-as staat de inwoners aantal en op de Y-as de jaren die de inwoners vertegenwoordigen. 
 
+
+### Filteren
+Ik heb ook een filter functie aangemaakt. Ik heb een checkbox aangemaakt met een label laatste 10 jaar weergeven. Als de label gecheckt wordt, wordt er een if state geactiveerd. Een nieuwe variabel wordt aangemaakt met de data die groter is dan 16.4. Hierdoor krijg je de resultaten te zien van de afgelopen 10 jaar.
+```
+    d3.select("#FilterJaren").on("change", function () {
+
+      const checked = d3.select(this).property("checked");
+      if (checked === true) {
+
+        const gefilterd = dataNederland.filter((d) => d.inwoners > 16.4);
+
+        return update(gefilterd);
+      }
+      update(dataNederland);
+    });
 ```
 
 <img src="https://camo.githubusercontent.com/de9f1f5a9dc42fa6fc2550d6ec3b5b595899149f5440218511d5ec07f79fb43c/68747470733a2f2f692e6962622e636f2f6754466b3764702f53636865726d61666265656c64696e672d323032312d31322d30322d6f6d2d31332d33332d35302e706e67" alt="Grafiek" width="400px"
