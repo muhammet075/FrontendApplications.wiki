@@ -5,4 +5,4 @@
 * [SVG Oefening](https://github.com/muhammet075/FrontendApplications/wiki/SVG-Oefening)
 
 ## Bronnen
-* [Bronnen](https://github.com/muhammet075/Frontend-data/wiki/Bronnen)
+* [Bronnen](https://github.com/muhammet075/FrontendApplications/wiki/Bronnen)
