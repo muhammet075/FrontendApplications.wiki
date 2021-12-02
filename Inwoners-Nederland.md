@@ -1,0 +1,25 @@
+# Inwoners Nederland
+
+Met een opgezette NodeJS Server heb ik een API `gefetcht`. De API (https://countriesnow.space/api/v0.1/countries/population), gaat over landen en dan per land informatie. Ik heb data over Nederland uit de API gehaald, Nederland was nummer 186 in de lijst dus heb ik met `[185]` Nederland kunnen definiëren. Ik heb de inwoners aantal van de afgelopen jaren van Nederland opgehaald en ik heb heb de miljoen getallen afgerond.
+
+Eerst haal ik de data op met een loop en vervolgens rond ik de getallen af, met de `.slice` commando. Daarmee haal ik 4 karakters aan het eind weg. Dus bijvoorbeeld 17000000 wordt dan 170.
+
+`var afronden = nieuwData[i].value.toString().slice(0, -4);`
+<br/>
+
+Na het afronden heb ik een komma geplaatst na de eerste karakter. Dus 17000 wordt dan 1.70
+
+`var decimalen = afronden.slice(0, 2) + "." + afronden.slice(2);`
+<br/>
+
+Na het afronden en het decimalen van de data heb ik het in een nieuwe array gepusht en vervolgens laten renderen naar de EJS bestand. In mijn script heb ik met EJS de nieuwe array gevuld met data die ik heb afgerond.<br/>
+
+`//met EJS wordt de data uit de API toegevoegd in de array
+      const dataNederland = [
+          <%for (i = 20; i < inwoners.length; i++) {%>
+            { inwoners: <%= inwoners[i] %>, jaar: <%= nieuwData[i].year %> },
+          <%}%>
+        ];`
+
+Met EJS heb ik met een loop de inwoners van Nederland van 1960 tot en met 2018 in een lijst weergegeven. De data is afkomstig uit de server.js bestand. Vervolgens ben ik aan de slag gegaan met D3.
+
