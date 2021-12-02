@@ -11,3 +11,55 @@ Sterke back-end – Node.js is geschreven in C en C++, wat het snel maakt en fun
 Multi-platform – Doordat het meerdere platforms ondersteunt kan je eenvoudig SaaS websites, desktop apps en zelfs mobiele apps maken, allemaal met Node.js.<br/><br/>
 Makkelijk te onderhouden – Node.js is een makkelijke keuze voor developers, aangezien zowel de front-end als de back-end met een taal kunnen worden beheerd, JavaScript.<br/><br/>
 bron: https://kinsta.com/nl/kennisbank/wat-is-node-js/
+
+
+Met de onderstaande code wordt Express aangeroepen en gebruikt voor in de NodeJS Server. Ook wordt er een port aangemaakt.
+```
+const express = require("express");
+const expressLayouts = require("express-ejs-layouts");
+const app = express();
+const port = process.env.PORT || 5000;
+```
+
+Hier wordt er statische bestanden beschikbaar gesteld, bijvoorbeeld javascript en css bestanden.
+```
+app.use(express.static("public"));
+app.use("/css", express.static(__dirname + "public.css"));
+app.use("/js", express.static(__dirname + "public.js"));
+```
+
+Hier wordt er een route aangemaakt, bijvoorbeeld als er na de url of de slash ( / ), niks wordt getypt, dan rendert de server de index.ejs pagina. Voor elke pagina heb ik een specifiek route aangemaakt.
+```
+app.get("/", (req, res) => {
+  res.render("index");
+});
+```
+
+
+## API Fetchen
+Hieronder wordt met async en await een api gefetcht. Op de pagina <a href="https://github.com/muhammet075/FrontendApplications/wiki/Inwoners-Nederland">Inwoners Nederland</a> ben ik er dieper op ingegaan.
+```
+async function handleSteden(req, res) {
+  const stedenApi = await fetch(
+    "https://countriesnow.space/api/v0.1/countries/"
+  )
+    .then((res) => res.json())
+    .then((json) => {
+      let stedenData = json.data[150].cities;
+
+      console.log(stedenData);
+
+      let stedenArray = [];
+
+      for (let i = 0; i < stedenData.length; i++) {
+        stedenArray.push(stedenData[i]);
+      }
+
+      console.log(stedenArray);
+
+      res.render("plaatsen", {
+        stedenArray: stedenArray,
+      });
+    });
+}
+```
