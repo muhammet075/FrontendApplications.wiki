@@ -9,5 +9,5 @@ Snelheid – Niet-blokkerende thread-uitvoering maakt Node.js nog sneller en eff
 Pakketten – Er is een groot aantal open source Node.js packages beschikbaar die je werk kunnen vereenvoudigen. Er zijn momenteel meer dan een miljoen pakketten in het NPM ecosysteem.<br/><br/>
 Sterke back-end – Node.js is geschreven in C en C++, wat het snel maakt en functies toevoegt als netwerkondersteuning.<br/><br/>
 Multi-platform – Doordat het meerdere platforms ondersteunt kan je eenvoudig SaaS websites, desktop apps en zelfs mobiele apps maken, allemaal met Node.js.<br/><br/>
-Makkelijk te onderhouden – Node.js is een makkelijke keuze voor developers, aangezien zowel de front-end als de back-end met een taal kunnen worden beheerd, JavaScript.<br/>
+Makkelijk te onderhouden – Node.js is een makkelijke keuze voor developers, aangezien zowel de front-end als de back-end met een taal kunnen worden beheerd, JavaScript.<br/><br/>
 bron: https://kinsta.com/nl/kennisbank/wat-is-node-js/
