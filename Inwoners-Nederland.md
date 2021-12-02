@@ -25,7 +25,8 @@ Met EJS wordt de data uit de API toegevoegd in de array
             { inwoners: <%= inwoners[i] %>, jaar: <%= nieuwData[i].year %> },
           <%}%><br/>
         ];
-```<br/>
+```
+<br/>
 
 ## D3
 Met EJS heb ik met een loop de inwoners van Nederland van 1960 tot en met 2018 in een lijst weergegeven. De data is afkomstig uit de server.js bestand. Vervolgens ben ik aan de slag gegaan met D3.
