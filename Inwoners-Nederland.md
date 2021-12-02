@@ -40,7 +40,30 @@ De groottes van de margin width en height definieren voor de grafiek. Met deze v
     const width = 1000 - (margin.left - margin.right);
     const height = 1000 - (margin.top - margin.bottom);
 ```
-Vervolgens maak ik de SVG aan 
+Vervolgens maak ik de SVG aan, ik selecteer de ID waar de grafiek moet komen, en voeg er "svg" toe. Daarna wordt de data met de inwoners met de tag `.data.` toegevoegd en met d3.descending wordt het van groot naar klein gedisplayd.
+```
+    const svg = d3
+      .select("#grafiekNL")
+      .append("svg")
+      .data(dataNederland.sort((a, b) => d3.descending(a.inwoners, b.inwoners)))
+      .attr("width", width + (margin.left + margin.right))
+      .attr("height", height + (margin.top + margin.bottom));
+```
+<br/>
+
+
+Voor de Y-as heb ik een domein toegevoegd van 13 tot en met 17. Met .paddingInner worden de groottes van de rechthoeken in de chart verkleind.
+```
+const yschaal = d3
+      .scaleBand()
+      .domain([16, 17])
+      .paddingInner(0.3)
+      .range([margin.bottom, height - margin.top]);
+```
+
+En voor de X-as wordt de lengte min de margin left en right gedaan. Dat de range is.
+`const xschaal = d3.scaleLinear().range([width - margin.left, margin.right]);`
+
 
 
 ## Filteren
