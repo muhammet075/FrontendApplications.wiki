@@ -1,6 +1,10 @@
 # Inwoners Nederland
 
-Met een opgezette NodeJS Server heb ik een API `gefetcht`. De API (https://countriesnow.space/api/v0.1/countries/population), gaat over landen en dan per land informatie. Ik heb data over Nederland uit de API gehaald, Nederland was nummer 186 in de lijst dus heb ik met `[185]` Nederland kunnen definiëren. Ik heb de inwoners aantal van de afgelopen jaren van Nederland opgehaald en ik heb heb de miljoen getallen afgerond.
+## API
+
+Met een opgezette NodeJS Server heb ik een API `gefetcht`. De API (https://countriesnow.space/api/v0.1/countries/population), gaat over landen en dan per land informatie. Ik heb data over Nederland uit de API gehaald, Nederland was nummer 186 in de lijst dus heb ik met `[185]` Nederland kunnen definiëren. Ik heb de inwoners aantal van de afgelopen jaren van Nederland opgehaald en ik heb heb de miljoen getallen afgerond.<br/>
+
+## Data
 
 Eerst haal ik de data op met een loop en vervolgens rond ik de getallen af, met de `.slice` commando. Daarmee haal ik 4 karakters aan het eind weg. Dus bijvoorbeeld 17000000 wordt dan 170.
 
@@ -21,14 +25,15 @@ Met EJS wordt de data uit de API toegevoegd in de array
             { inwoners: <%= inwoners[i] %>, jaar: <%= nieuwData[i].year %> },
           <%}%><br/>
         ];
-```
+```<br/>
 
+## D3
 Met EJS heb ik met een loop de inwoners van Nederland van 1960 tot en met 2018 in een lijst weergegeven. De data is afkomstig uit de server.js bestand. Vervolgens ben ik aan de slag gegaan met D3.
 
 Ik heb met de Data een barchart gemaakt, op de X-as staat de inwoners aantal en op de Y-as de jaren die de inwoners vertegenwoordigen. 
 
 
-### Filteren
+## Filteren
 Ik heb ook een filter functie aangemaakt. Ik heb een checkbox aangemaakt met een label laatste 10 jaar weergeven. Als de label gecheckt wordt, wordt er een if state geactiveerd. Een nieuwe variabel wordt aangemaakt met de data die groter is dan 16.4. Hierdoor krijg je de resultaten te zien van de afgelopen 10 jaar.
 ```
     d3.select("#FilterJaren").on("change", function () {
